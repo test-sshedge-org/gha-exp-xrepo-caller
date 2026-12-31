@@ -1,0 +1,16 @@
+name: X2 call callee at S1, switched off
+on:
+  workflow_dispatch:
+    inputs:
+      enable:
+        type: boolean
+        default: false
+permissions: {}
+jobs:
+  always:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo always
+  optional:
+    if: ${{ inputs.enable }}
+    uses: test-sshedge-org/gha-exp-xrepo-callee/.github/workflows/callee.yml@72cafe524291c547e5f2c5d1ea778af043532c88

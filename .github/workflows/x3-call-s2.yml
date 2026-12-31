@@ -1,0 +1,6 @@
+name: X3 call callee at S2 (lockfile lists it)
+on: workflow_dispatch
+permissions: {}
+jobs:
+  call:
+    uses: test-sshedge-org/gha-exp-xrepo-callee/.github/workflows/callee.yml@eb79976523d16f0a89d900010e6fa45b5c8d36ad
