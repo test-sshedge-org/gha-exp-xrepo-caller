@@ -1,0 +1,7 @@
+name: X4 callee with a step action, covered by its lock (S5)
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  call:
+    uses: test-sshedge-org/gha-exp-xrepo-callee/.github/workflows/callee-steps.yml@fa856dfa08107f0ae3de2a641ffb6371318feb09

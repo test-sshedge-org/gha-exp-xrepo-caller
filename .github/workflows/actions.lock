@@ -9,6 +9,10 @@ workflows:
     '.github/workflows/x1-call-s1.yml': []
     '.github/workflows/x2-call-s1-off.yml': []
     '.github/workflows/x3-call-s2.yml': []
+    '.github/workflows/x4-call-steps.yml': []
+    '.github/workflows/x5-call-stale.yml': []
+    '.github/workflows/x6-call-nested-good.yml': []
+    '.github/workflows/x7-call-nested-bad.yml': []
 dependencies:
     'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1':
         ref: 'v7.0.1'

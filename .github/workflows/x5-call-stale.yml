@@ -1,0 +1,7 @@
+name: X5 callee whose lock entry omits its action (S6)
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  call:
+    uses: test-sshedge-org/gha-exp-xrepo-callee/.github/workflows/callee-stale.yml@71139d270e2a3b6f53523ff79421a0528f62394c

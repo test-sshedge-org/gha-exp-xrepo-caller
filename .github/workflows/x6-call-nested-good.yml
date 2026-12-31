@@ -1,0 +1,7 @@
+name: X6 nested call to a listed third-repo workflow (S5)
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  call:
+    uses: test-sshedge-org/gha-exp-xrepo-callee/.github/workflows/callee-nested-good.yml@fa856dfa08107f0ae3de2a641ffb6371318feb09
